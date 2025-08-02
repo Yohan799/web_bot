@@ -1,0 +1,395 @@
+[
+  {
+    "question": "What is Deckoviz?",
+    "answer": "Deckoviz is an AI-powered smart art frame that transforms spaces with dynamic, personalized, and evolving artworks."
+  },
+  {
+    "question": "How does Deckoviz work?",
+    "answer": "Deckoviz connects to a mobile app, allowing you to upload images, use AI to style them, and display evolving art on the frame."
+  },
+  {
+    "question": "Who can use Deckoviz?",
+    "answer": "It is designed for homeowners, designers, hoteliers, therapists, and anyone wanting to enhance their space with dynamic art."
+  },
+  {
+    "question": "What makes Deckoviz unique?",
+    "answer": "It combines generative AI with personalized curation, turning walls into living canvases that evolve with your mood and style."
+  },
+  {
+    "question": "Does Deckoviz support AI style transfer?",
+    "answer": "Yes, it can transform your photos into artistic styles like Van Gogh, Ghibli, and many more."
+  },
+  {
+    "question": "Can I animate my images with Deckoviz?",
+    "answer": "Yes, it supports image-to-GIF and video conversions, creating cinematic loops and animations."
+  },
+  {
+    "question": "Does Deckoviz have an art library?",
+    "answer": "Yes, it comes with an unlimited and expanding art library featuring multiple styles and themes."
+  },
+  {
+    "question": "How is Deckoviz set up?",
+    "answer": "Just unbox, plug it in, connect to Wi-Fi, pair with the app, and start curating your display."
+  },
+  {
+    "question": "Is Deckoviz also a TV?",
+    "answer": "Yes, it is built on Android TV, so you can also access Netflix, YouTube, and other apps."
+  },
+  {
+    "question": "Which industries use Deckoviz?",
+    "answer": "Industries like hospitality, restaurants, offices, wellness centers, retail, and schools benefit from Deckoviz."
+  },
+  {
+    "question": "How does it enhance hotels?",
+    "answer": "Deckoviz elevates guest experiences with dynamic, mood-setting visuals in lobbies, rooms, and lounges."
+  },
+  {
+    "question": "What value does it bring to restaurants?",
+    "answer": "It creates a customized dining atmosphere with visuals that enhance branding and customer moods."
+  },
+  {
+    "question": "Can Deckoviz improve workspaces?",
+    "answer": "Yes, it supports productivity and creativity by displaying visuals that boost focus and inspiration."
+  },
+  {
+    "question": "Does it help schools?",
+    "answer": "Yes, it enhances learning spaces with inspiring, dynamic visuals that foster creativity."
+  },
+  {
+    "question": "How does real estate benefit?",
+    "answer": "It adds dynamic staging to model homes and showrooms, helping buyers visualize modern living spaces."
+  },
+  {
+    "question": "Do I need a subscription?",
+    "answer": "Each device includes 6 months of free subscription; afterward, premium plans unlock AI upgrades and collections."
+  },
+  {
+    "question": "What sizes are available?",
+    "answer": "Deckoviz comes in Starter (43-inch), Premium (55-inch), Professional (55-inch 4K UHD), and custom Enterprise versions."
+  },
+  {
+    "question": "What is the Starter model?",
+    "answer": "It’s a 43-inch HD display offering basic AI features, personalization, and access to an expanding art library."
+  },
+  {
+    "question": "What is special about the Premium frame?",
+    "answer": "The Premium has a 55-inch Full HD display with advanced AI learning, more storage, and personalization."
+  },
+  {
+    "question": "What makes the Professional frame unique?",
+    "answer": "It features a 55-inch 4K UHD display, superior visuals, premium finishes, and advanced personalization."
+  },
+  {
+    "question": "Is there an enterprise option?",
+    "answer": "Yes, Enterprise offers custom sizing, multi-frame management, branded content, and API integrations."
+  },
+  {
+    "question": "Does Deckoviz allow music pairing?",
+    "answer": "Yes, you can pair music with art collections to enhance the immersive experience."
+  },
+  {
+    "question": "What is Intelligent Art Search?",
+    "answer": "It's an AI-powered search feature to find and display artworks that match your mood and style."
+  },
+  {
+    "question": "How does Deckoviz learn preferences?",
+    "answer": "Its AI adapts over time to your selections, displaying art that aligns with your evolving taste."
+  },
+  {
+    "question": "Can I create personal collections?",
+    "answer": "Yes, you can curate themed collections, set display preferences, and save them in your account."
+  },
+  {
+    "question": "Does it work offline?",
+    "answer": "Stored artworks can be displayed offline, but AI features and updates require Wi-Fi."
+  },
+  {
+    "question": "What do customers say?",
+    "answer": "Users praise Deckoviz for creativity, emotional impact, and its ability to transform spaces beautifully."
+  },
+  {
+    "question": "How does it support wellness centers?",
+    "answer": "It creates calming environments that promote healing, relaxation, and emotional well-being."
+  },
+  {
+    "question": "Is there a mobile app?",
+    "answer": "Yes, the mobile app allows you to upload photos, customize settings, and control the frame remotely."
+  },
+  {
+    "question": "Can Deckoviz display personal photos?",
+    "answer": "Yes, you can upload your photos and have them styled by AI or curated as a personal gallery."
+  },
+  {
+    "question": "Does Deckoviz support video loops?",
+    "answer": "Yes, static images can be converted into animated GIFs or cinematic video loops."
+  },
+  {
+    "question": "Is Deckoviz good for retail spaces?",
+    "answer": "Yes, it helps boutiques and showrooms create memorable atmospheres that enhance customer experience."
+  },
+  {
+    "question": "Can therapists use Deckoviz?",
+    "answer": "Yes, therapists use it to create serene and emotionally supportive environments."
+  },
+  {
+    "question": "How long does setup take?",
+    "answer": "The plug-and-play setup takes less than 5 minutes."
+  },
+  {
+    "question": "Can I control Deckoviz remotely?",
+    "answer": "Yes, all functions can be managed via the Deckoviz mobile app."
+  },
+  {
+    "question": "Does it evolve automatically?",
+    "answer": "Yes, the AI automatically curates and updates visuals based on usage patterns and preferences."
+  },
+  {
+    "question": "What does 'dynamic art' mean?",
+    "answer": "Dynamic art evolves over time, responding to moods, times, and user preferences."
+  },
+  {
+    "question": "Is Deckoviz customizable?",
+    "answer": "Yes, you can customize collections, display modes, and themes to match your style."
+  },
+  {
+    "question": "Can I integrate Deckoviz with smart home systems?",
+    "answer": "Enterprise versions offer API integrations for smart home and commercial setups."
+  },
+  {
+    "question": "Does it support multiple frames?",
+    "answer": "Enterprise packages support multi-frame network management for businesses and galleries."
+  },
+  {
+    "question": "Can Deckoviz display branded content?",
+    "answer": "Yes, businesses can upload and display branded visuals for marketing and ambiance."
+  },
+  {
+    "question": "Does it come with warranty?",
+    "answer": "Yes, Deckoviz comes with standard warranty and customer support."
+  },
+  {
+    "question": "What is the price of the Starter frame?",
+    "answer": "The Starter model is priced at $699 after a $50 discount."
+  },
+  {
+    "question": "How much is the Premium model?",
+    "answer": "The Premium frame costs $949, offering enhanced features and personalization."
+  },
+  {
+    "question": "What is the price of the Professional frame?",
+    "answer": "The Professional model is $1199 and provides the ultimate visual and AI experience."
+  },
+  {
+    "question": "Are there discounts?",
+    "answer": "Yes, early buyers get $50 off, and the first 5000 customers receive special offers."
+  },
+  {
+    "question": "Does Deckoviz ship worldwide?",
+    "answer": "Yes, Deckoviz offers international shipping with a clear policy on its website."
+  },
+  {
+    "question": "Is there a return policy?",
+    "answer": "Yes, Deckoviz has a return policy outlined in its terms and conditions."
+  },
+  {
+    "question": "Does it require frequent updates?",
+    "answer": "Updates are automatic and improve AI features, library content, and performance."
+  },
+  {
+    "question": "Can I use Deckoviz for exhibitions?",
+    "answer": "Yes, its dynamic visuals and customization make it perfect for art exhibitions and galleries."
+  },
+  {
+    "question": "Does Deckoviz have a community?",
+    "answer": "Yes, Deckoviz has a community where users share experiences, collections, and creative ideas."
+  },
+  {
+    "question": "What is the Wall of Love?",
+    "answer": "The Wall of Love is a section showcasing testimonials and reviews from happy Deckoviz customers."
+  },
+  {
+    "question": "What is the Leaderboard feature?",
+    "answer": "The Leaderboard highlights top-performing users or businesses in the Deckoviz community."
+  },
+  {
+    "question": "Can Deckoviz change visuals based on time of day?",
+    "answer": "Yes, it can display art that matches the time, mood, or ambiance required."
+  },
+  {
+    "question": "Does it support voice control?",
+    "answer": "Currently, voice control is not natively supported, but integration may be available in future updates."
+  },
+  {
+    "question": "Can Deckoviz display advertisements?",
+    "answer": "Yes, businesses can use it to display promotional or branded content."
+  },
+  {
+    "question": "How does AI curation work?",
+    "answer": "AI analyzes your preferences and automatically selects and displays artworks aligned with your taste."
+  },
+  {
+    "question": "Does it have a mobile-friendly interface?",
+    "answer": "Yes, the Deckoviz app is optimized for a smooth mobile experience."
+  },
+  {
+    "question": "Can I upload unlimited photos?",
+    "answer": "Yes, you can upload as many photos as you like and apply AI styles to them."
+  },
+  {
+    "question": "Does Deckoviz support custom themes?",
+    "answer": "Yes, users can create and apply custom themes for their art display."
+  },
+  {
+    "question": "Is the art collection updated regularly?",
+    "answer": "Yes, new artworks are continuously added to the expanding library."
+  },
+  {
+    "question": "Can Deckoviz display NFTs?",
+    "answer": "While not explicitly mentioned, the device can display digital images, including NFTs, as long as they are uploaded."
+  },
+  {
+    "question": "Does it have parental controls?",
+    "answer": "Currently, there is no dedicated parental control feature, but content selection can be managed manually."
+  },
+  {
+    "question": "Is Deckoviz energy efficient?",
+    "answer": "Yes, it uses energy-saving display technology suitable for continuous operation."
+  },
+  {
+    "question": "Does it support 4K content?",
+    "answer": "The Professional frame supports 4K UHD visuals for enhanced clarity and detail."
+  },
+  {
+    "question": "Can I schedule art changes?",
+    "answer": "Yes, you can schedule when and how artworks change using the app settings."
+  },
+  {
+    "question": "Does Deckoviz work in portrait mode?",
+    "answer": "Frames are primarily landscape, but some models and content can adapt to portrait orientation."
+  },
+  {
+    "question": "What AI technologies power Deckoviz?",
+    "answer": "It uses AI for style transfer, curation, personalization, and intelligent search."
+  },
+  {
+    "question": "Does it come preloaded with art?",
+    "answer": "Yes, Deckoviz ships with a preloaded collection of artworks to get you started."
+  },
+  {
+    "question": "How is content updated?",
+    "answer": "Art and software updates are delivered through cloud services automatically."
+  },
+  {
+    "question": "Can Deckoviz play music?",
+    "answer": "It doesn't play music directly, but it supports pairing music with art collections for ambiance."
+  },
+  {
+    "question": "What is AI style transfer?",
+    "answer": "AI style transfer applies famous artistic styles to your personal photos, making them look like paintings."
+  },
+  {
+    "question": "Can I share my collections with others?",
+    "answer": "Yes, curated collections can be shared with the Deckoviz community or privately."
+  },
+  {
+    "question": "Does Deckoviz work without the app?",
+    "answer": "The app is required for customization and uploads, but preloaded art can display without it."
+  },
+  {
+    "question": "Is there a limit to animation loops?",
+    "answer": "No, you can create and display unlimited animations and loops."
+  },
+  {
+    "question": "What is the difference between static and dynamic art?",
+    "answer": "Static art remains unchanged, while dynamic art evolves and adapts over time."
+  },
+  {
+    "question": "How is Deckoviz different from a digital photo frame?",
+    "answer": "Unlike a simple photo frame, Deckoviz uses AI to evolve, style, and intelligently curate art experiences."
+  },
+  {
+    "question": "Can I use Deckoviz for branding?",
+    "answer": "Yes, businesses can upload logos, promotional visuals, and branded content for display."
+  },
+  {
+    "question": "Does it integrate with social media?",
+    "answer": "While not directly mentioned, you can manually upload content from social platforms."
+  },
+  {
+    "question": "What is the immersive experience feature?",
+    "answer": "It blends visuals, ambiance, and personalization to create emotionally resonant spaces."
+  },
+  {
+    "question": "Can I control multiple frames with one app?",
+    "answer": "Yes, especially in enterprise setups, one app can manage multiple frames."
+  },
+  {
+    "question": "Does Deckoviz support multiple users?",
+    "answer": "Yes, different users can log in to customize their preferences and collections."
+  },
+  {
+    "question": "How does Deckoviz enhance wellness?",
+    "answer": "It uses calming visuals to promote emotional balance, making spaces more serene."
+  },
+  {
+    "question": "Can Deckoviz display motivational quotes?",
+    "answer": "Yes, you can upload custom quote posters or overlay text on visuals."
+  },
+  {
+    "question": "Is there a trial period?",
+    "answer": "There is no free hardware trial, but you get 6 months of free premium features with purchase."
+  },
+  {
+    "question": "How do businesses use Deckoviz?",
+    "answer": "Businesses use it for branding, ambiance, customer engagement, and dynamic decor."
+  },
+  {
+    "question": "What happens after the 6-month free subscription?",
+    "answer": "You can continue using basic features or subscribe to access advanced AI and premium collections."
+  },
+  {
+    "question": "Does Deckoviz support cloud storage?",
+    "answer": "Yes, uploaded content is securely stored and synced via cloud services."
+  },
+  {
+    "question": "Can Deckoviz create dreamlike visuals?",
+    "answer": "Yes, it can generate imaginative and dreamlike visuals using AI-powered creativity."
+  },
+  {
+    "question": "What makes Deckoviz emotional?",
+    "answer": "Its AI is designed to display art that resonates with human emotions and moods."
+  },
+  {
+    "question": "Can I request custom features?",
+    "answer": "Yes, enterprise clients can request custom features and integrations."
+  },
+  {
+    "question": "What is the Deckoviz mission?",
+    "answer": "Deckoviz aims to bring life, magic, and emotional intelligence into spaces through AI-powered art."
+  },
+  {
+    "question": "Can Deckoviz display seasonal themes?",
+    "answer": "Yes, you can schedule seasonal or event-specific themes easily."
+  },
+  {
+    "question": "Does it work with Bluetooth?",
+    "answer": "The Premium and Professional models support Bluetooth connectivity."
+  },
+  {
+    "question": "Is Deckoviz future-proof?",
+    "answer": "Yes, continuous AI updates and expanding features keep it ahead of traditional digital displays."
+  },
+  {
+    "question": "What is the shipping time?",
+    "answer": "Shipping times vary by location but are typically detailed during checkout."
+  },
+  {
+    "question": "Is there customer support?",
+    "answer": "Yes, Deckoviz offers dedicated support for setup, troubleshooting, and guidance."
+  },
+  {
+    "question": "Why should I choose Deckoviz?",
+    "answer": "Because it transforms ordinary spaces into extraordinary experiences with evolving AI-powered art."
+  }
+]
+
